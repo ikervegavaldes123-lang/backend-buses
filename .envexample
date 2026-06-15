@@ -1,0 +1,2 @@
+PORT=3030
+MONGO_URI=mongodb+srv://[agregar usuario]:[agregar password][agregar base de dato]/[agregar cluster]?appName=[agregar db]
